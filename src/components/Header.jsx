@@ -7,7 +7,7 @@ const Header = () => {
 
     <div className='flex justify-between items-center shadow-lg bg-amber-200'>
 
-      <div className='flex justify-between w-20 p-2 ml-125 items-center mt-6'>
+      <div className='flex justify-between w-20 p-2 ml-20 items-center mt-6'>
         <img className='flex'
           src={hospital} alt="hospital logo" />
 
